@@ -31,8 +31,8 @@ Put these in `/tmp/<domain>/`:
 ## Usage
 
 ```bash
-git clone https://github.com/<your-username>/carbonio-whitelabel.git
-cd carbonio-whitelabel
+cd /opt/zextras
+git clone https://github.com/roopesh-kumar-sharma/zextras-carbonio-whitelabel.git
 sudo bash whitelable.sh
 ```
 
