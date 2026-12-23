@@ -16,7 +16,6 @@
 ## Requirements
 
 - Carbonio CE, root access, Bash and GNU tools
-- DNS, virtual host and certificate for the webmail hostname already configured
 
 ## Assets
 
