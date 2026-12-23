@@ -57,12 +57,6 @@ Run it once for each domain.
 
 Upgrades overwrite the patched files. Run the script again for one domain; the others keep their settings if `/opt/zextras/web/logos/` survived the upgrade.
 
-## Restore
-
-Originals of edited JavaScript and HTML files are saved in `/root/whitelabel-backups/<timestamp>/`.
-
-```bash
-cp -a /root/whitelabel-backups/<timestamp>/. /
 ```
 
 Use the backup taken before the first run. Do not restore a backup made before an upgrade onto the upgraded version.
