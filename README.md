@@ -67,12 +67,6 @@ cp -a /root/whitelabel-backups/<timestamp>/. /
 
 Use the backup taken before the first run. Do not restore a backup made before an upgrade onto the upgraded version.
 
-## Troubleshooting
-
-- `WARNING: ... not patched`: your version's asset names or code differ from the ones the script expects.
-- Changes not visible: use a private window.
-- Images missing: check that `https://<hostname>/static/logos/<hostname>/login.png` returns 200.
-
 ## Credits
 
 The image and logo patching method comes from Anahuac's article [Customizing Carbonio CE appearance](https://www.anahuac.eu/customizing-carbonio-appearance/).
