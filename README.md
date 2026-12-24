@@ -2,7 +2,7 @@
 
 `whitelable.sh` brands the Carbonio CE login page and webmail per domain.
 
-> Unofficial. Not affiliated with or endorsed by Zextras. It edits files under `/opt/zextras/web`, 
+> Unofficial. Not affiliated with or endorsed by Zextras. It edits files under `/opt/zextras/web`
 ## What it changes
 
 | Item | Scope |
